@@ -1,18 +1,41 @@
-# Reconhecimento_de_Placas
-Este é um projeto realizado por mim e meu amigo Thiago para a conclusão de uma materia de nossa faculdade.
+# Reconhecimento de Placas para Controle de Acesso
 
-# Resumo
-O sistema de reconhecimento de placa dos veículos será voltado para a área de controle de acesso para portarias. O mesmo irá facilitar o acesso de usuários cadastrados no sistema pela placa do seu veículo, identificando-a e liberando ou barrando seu acesso.
+Sistema para portarias que captura a imagem de um veículo por câmera IP ou webcam, lê a placa por OCR e compara com as placas cadastradas no banco de dados.
 
-O reconhecimento da placa será feito através de uma câmera Ip ou também   pode ser feito por um webcam conectado ao computador.  O sistema registra uma foto a cada períodos de tempo e converte o código da placa para texto , assim sendo possível a comparação com as placas cadastradas dentro do banco de dados, trazendo segurança e rapidez para o controle de acesso. 
+Projeto acadêmico de Engenharia da Computação desenvolvido em dupla por Uriel da Conceição e Thiago. Este é um fork do [repositório original](https://github.com/USPaiva/Reconhecimento_de_Placas).
 
+## Funcionalidades
 
-# Observações
-  Execute os arquivos Tela_login.py e o Tela_Controle_Acesso.py juntos.
+- Login de operadores
+- Cadastro de operadores, clientes, veículos e câmeras
+- Captura de imagem e leitura da placa
+- Registro de acessos
 
+## Tecnologias
 
-# Palavras-chave: 
-  Controle de acesso, reconhecimento de placa, segurança.
+Python · OpenCV · Tesseract OCR · MySQL · Tkinter · PySimpleGUI
 
-# Área do Conhecimento: 
-  Engenharias – Engenharia da computação
+## Estrutura
+
+```
+sistema/   código da aplicação
+BD/        script do banco de dados
+docs/      requisitos, modelo de dados, apresentação, trabalho final e vídeo
+```
+
+## Como executar
+
+1. Instale o MySQL e importe `BD/Placa.sql`.
+2. Instale o [Tesseract OCR](https://github.com/tesseract-ocr/tesseract). O caminho esperado está em `sistema/CRUD/Filtros.py`.
+3. Instale as dependências: `pip install -r requirements.txt`
+4. Ajuste a conexão em `sistema/CRUD/Objetos/Conexao.py`.
+5. Execute, em terminais separados:
+
+```bash
+python sistema/Tela_login.py
+python sistema/Tela_Controle_Acesso.py
+```
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).

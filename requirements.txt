@@ -1,0 +1,5 @@
+opencv-python
+pytesseract
+mysql-connector-python
+Pillow
+PySimpleGUI
